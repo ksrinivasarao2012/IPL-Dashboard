@@ -32,7 +32,8 @@ The single-sheet dashboard is designed for ease of use and quick insights, incor
 
 Below is a screenshot of the complete one-page dashboard.  
 
-![Main Dashboard](./images/dashboard.png)
+![Main Dashboard](./dashboard.png)
+
 
 ---
 
@@ -66,3 +67,4 @@ The dataset used for this project was compiled from multiple CSV files, sourced 
 ## License
 
 This project is licensed under the MIT License.
+# IPL-Dashboard
